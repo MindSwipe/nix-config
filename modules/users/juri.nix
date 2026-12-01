@@ -32,6 +32,7 @@
       java
       obsidian
       noctalia
+      devenv-sh
 
       self.unfree
     ];
