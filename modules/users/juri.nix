@@ -11,6 +11,10 @@
       ]
       ++ config.customGroups.extraGroups;
     };
+
+    nix.settings.trusted-users = [
+      "juri"
+    ];
   };
 
   flake.homeModules.juri = { ... }: {
