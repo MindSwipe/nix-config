@@ -15,6 +15,7 @@
       self.nixosModules.nix-ld
       self.nixosModules.tailscale
       self.nixosModules.laptopSuspend
+      self.nixosModules.linux-id
 
       inputs.home-manager.nixosModules.home-manager
       {
