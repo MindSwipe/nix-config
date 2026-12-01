@@ -16,9 +16,9 @@
 
       config = lib.mkIf cfg.enable {
         home.packages = with pkgs; [
-          clang
-          clang-analyzer
-          clang-tools
+          llvmPackages.clang
+          llvmPackages.clang-tools
+          llvmPackages.libclang
         ];
 
         homeModules.vscode = {
