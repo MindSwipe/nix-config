@@ -26,7 +26,8 @@
       fish
       tmux
       alacritty
-      c
+      # TODO: Fix duplicate deps for this module
+      # c
       k8s
       csharp
       rust
@@ -37,6 +38,7 @@
       obsidian
       noctalia
       devenv-sh
+      fonts
 
       self.unfree
     ];
@@ -48,7 +50,7 @@
       fish.enable = true;
       tmux.enable = true;
       alacritty.enable = true;
-      c.enable = true;
+      # c.enable = true;
       k8s.enable = true;
       csharp.enable = true;
 
